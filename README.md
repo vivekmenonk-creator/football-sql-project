@@ -93,7 +93,7 @@ The database consists of **5 tables**:
 ---
 
 ## 👤 Author
-
-**[Your Name]**  
+Vivek Menon k 
 Aspiring Data Analyst | SQL Enthusiast  
-[LinkedIn Profile](https://linkedin.com/in/your-profile)
+[LinkedIn Profile](https://www.linkedin.com/in/vivek-menon-k-b0a5981b6/)
+
