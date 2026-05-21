@@ -1,0 +1,17 @@
+player_id,first_name,last_name,nationality,age,position,club_id
+101,Marcus,Rashford,English,26,Forward,1
+102,Bruno,Fernandes,Portuguese,29,Midfielder,1
+103,Vinicius,Junior,Brazilian,23,Forward,2
+104,Luka,Modric,Croatian,38,Midfielder,2
+105,Harry,Kane,English,30,Forward,3
+106,Joshua,Kimmich,German,29,Midfielder,3
+107,Kylian,Mbappe,French,25,Forward,4
+108,Marquinhos,Silva,Brazilian,29,Defender,4
+109,Federico,Chiesa,Italian,26,Forward,5
+110,Adrien,Rabiot,French,28,Midfielder,5
+111,Mohamed,Salah,Egyptian,31,Forward,6
+112,Virgil,Van Dijk,Dutch,32,Defender,6
+113,Robert,Lewandowski,Polish,35,Forward,7
+114,Pedri,Gonzalez,Spanish,21,Midfielder,7
+115,Raheem,Sterling,English,29,Forward,8
+116,Reece,James,English,24,Defender,8
